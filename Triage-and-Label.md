@@ -18,7 +18,7 @@ Github issues should have at least 2 labels :
 # Planning and Development
 Each Github issue can be categorized into the following two types
 ###  1. New Feature
-PM submit P0 features to Github and bring them to Grooming, like the way we are doing today
+PM submit P0 features (with a corresponding vertical label) to Github and bring them to Grooming, like the way we are doing today
 
 ### 2. Others (!=New Feature)
 * for bugs, or reopened features/fixes..., QA will assign the vertical label, plus the "_**need triage**_" label
