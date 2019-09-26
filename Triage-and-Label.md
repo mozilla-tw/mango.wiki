@@ -1,6 +1,6 @@
 # General
 
-Github issue should has at least the following 2 labels :
+Github issue should have at least the following 2 labels :
 
 * Each Github issue should have one of the 3 labels to specify its priority (we'll treat "no label" = P2, and add the P2 label from time to time):
   * _**P0**_ 
