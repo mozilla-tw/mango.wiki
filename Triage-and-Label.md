@@ -15,8 +15,8 @@
 # Planning and Development
 Each Github issue belongs to one of the two types
 ###  1. New Feature
-* PM adds P0, P1, or P2 on a brand new feature(user story) and sends it to grooming process followed by Sprint Planning
-* Alternatively, PM can just submit P0 features to Github and bring them to grooming, like the way we are doing today
+* PM adds P0, P1, or P2 on a brand new feature(user story) and sends it to Grooming followed by Sprint Planning
+* Alternatively, PM can just submit P0 features to Github and bring them to Grooming, like the way we are doing today
 
 ### 2. Others (!=New Feature)
 * for bugs, or reopened features/fixes..., they will get one of the vertical labels, plus the "_**need triage**_" label
