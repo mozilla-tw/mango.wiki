@@ -28,9 +28,8 @@ PM submit P0 features (with a corresponding vertical label) to Github and bring 
 * during triage we'll review and decide if the "P0 candidate" turns into a confirmed P0, which will be followed during Sprint Planning 
 
 # Testing
-* each CLOSED issue will get one of the 3 labels to mark its testing status:
+* each CLOSED issue will get one of the 2 labels to mark its testing status:
 
   * _**Q-verified**_ 
-  * _**Q-verify failed**_ 
   * _**Q-no need verification**_
  
