@@ -22,7 +22,7 @@ Each Github issue can be categorized into the following two types
 * Alternatively, PM can just submit P0 features to Github and bring them to Grooming, like the way we are doing today
 
 ### 2. Others (!=New Feature)
-* for bugs, or reopened features/fixes..., they will get one of the vertical labels, plus the "_**need triage**_" label
+* for bugs, or reopened features/fixes..., QA will assign the vertical label, plus the "_**need triage**_" label
 * PM keeps reviewing all issues within his/her own vertical label and decides if it's P0, P1, or P2
   * for P0, KEEP "_**need triage**_" and add _**P0**_ (it becomes a P0 "candidate" at this moment)
   * for others, REMOVE "_**need triage**_" and add either P1 or P2 
