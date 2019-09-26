@@ -1,10 +1,10 @@
 # General
-* each issue should have one of the 3 labels to specify its priority (we'll treat "no label" = P2, and add the P2 label from time to time):
+* Each Github issue should have one of the 3 labels to specify its priority (we'll treat "no label" = P2, and add the P2 label from time to time):
   * _**P0**_ 
   * _**P1**_ 
   * _**P2**_
 
-* each issue should have one of the vertical labels to specify its vertical domain:
+* Each Github issue should have one of the vertical labels to specify its vertical domain:
   * _**V-PLATFORM**_
   * _**V-GAME**_
   * _**V-TRAVEL**_
