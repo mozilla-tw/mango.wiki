@@ -23,7 +23,7 @@ Each Github issue can be categorized into the following two types
 
 ### 2. Others (!=New Feature)
 * for bugs, or reopened features/fixes..., QA will assign the vertical label, plus the "_**need triage**_" label
-* PM keeps reviewing all issues within his/her own vertical label and decides if it's P0, P1, or P2
+* PM keeps reviewing all issues within his/her own vertical and decides if it's P0, P1, or P2
   * for P0, KEEP "_**need triage**_" and add _**P0**_ (it becomes a P0 "candidate" at this moment)
   * for others, REMOVE "_**need triage**_" and add either P1 or P2 
 * during triage we'll review and decide if the "P0 candidate" turns into a confirmed P0, which will be followed during Sprint Planning 
