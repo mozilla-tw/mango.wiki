@@ -3,9 +3,9 @@
 Github issues should have at least 2 labels :
 
 * Each Github issue should have one of the 3 labels to specify its priority (we'll treat "no label" = P2, and add the P2 label from time to time):
-  * _**P0**_ 
-  * _**P1**_ 
-  * _**P2**_
+  * _**P0**_: you'd rather delay the release the go without this to be fixed/implemented
+  * _**P1**_: you believe it's very important in the near future
+  * _**P2**_: priority TBD but need to keep it in the radar
 
 * Each Github issue should have one of the vertical labels to specify its vertical domain:
   * _**V-PLATFORM**_
@@ -18,8 +18,7 @@ Github issues should have at least 2 labels :
 # Planning and Development
 Each Github issue can be categorized into the following two types
 ###  1. New Feature
-* PM adds P0, P1, or P2 on a brand new feature(user story) and sends it to Grooming followed by Sprint Planning
-* Alternatively, PM can just submit P0 features to Github and bring them to Grooming, like the way we are doing today
+PM submit P0 features to Github and bring them to Grooming, like the way we are doing today
 
 ### 2. Others (!=New Feature)
 * for bugs, or reopened features/fixes..., QA will assign the vertical label, plus the "_**need triage**_" label
