@@ -31,6 +31,6 @@ PM submit P0 features (with a corresponding vertical label) to Github and bring 
 * each CLOSED issue will get one of the 3 labels to mark its testing status:
 
   * _**Q-verified**_ 
-  * _**Q-verify_failed**_ 
-  * _**Q-no-need-verification**_
+  * _**Q-verify failed**_ 
+  * _**Q-no need verification**_
  
