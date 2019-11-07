@@ -6,4 +6,4 @@ Mango is the codename for new Firefox Lite, and  [Mango](https://github.com/mozi
 
 This github repo is public so for security bug please go file on [bugzilla](https://bugzilla.mozilla.org/enter_bug.cgi?product=Emerging%20Markets). 
 
-Choose product "Emerging Markets" and component "Security: Firefox Lite". You can use this [link](https://bugzilla.mozilla.org/enter_bug.cgi?product=Emerging%20Markets)  if you have a bugzilla.mozilla.org account logged in.
+Choose product "Emerging Markets" and component "Security: Firefox Lite". You can try this link if you have a bugzilla.mozilla.org account logged in: https://bugzilla.mozilla.org/enter_bug.cgi?product=Emerging%20Markets
