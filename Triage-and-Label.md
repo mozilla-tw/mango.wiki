@@ -1,6 +1,6 @@
 # General
 
-Github issues must have at least 2 labels:
+Each github issue has at least 2 labels:
 
 * One of the 3 labels to specify its priority (we'll treat "no label" = P2, and add the P2 label from time to time):
   * _**P0**_: you'd rather delay the release the go without this to be fixed/implemented
