@@ -1,13 +1,11 @@
 # General
 
-Github issues must have at least 2 labels :
+Github issues must have at least 2 labels:
 
 * One of the 3 labels to specify its priority (we'll treat "no label" = P2, and add the P2 label from time to time):
   * _**P0**_: you'd rather delay the release the go without this to be fixed/implemented
   * _**P1**_: you believe it's very important in the near future
   * _**P2**_: priority TBD but need to keep it in the radar
-
-plus
 
 * One of the vertical labels to specify its vertical domain:
   * _**V-PLATFORM**_
