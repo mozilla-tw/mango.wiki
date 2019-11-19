@@ -7,7 +7,9 @@ Github issues must have at least 2 labels :
   * _**P1**_: you believe it's very important in the near future
   * _**P2**_: priority TBD but need to keep it in the radar
 
-* one of the vertical labels to specify its vertical domain:
+plus
+
+* One of the vertical labels to specify its vertical domain:
   * _**V-PLATFORM**_
   * _**V-GAME**_
   * _**V-TRAVEL**_
