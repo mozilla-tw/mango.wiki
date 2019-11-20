@@ -1,8 +1,7 @@
-# General
-
-## Mango
+# Notice
 
 Mango is the codename for new Firefox Lite, and  [Mango](https://github.com/mozilla-tw/mango) is the _temporary_ repo for that. Before end of 2019, this will be merged to [FirefoxLite repo](https://github.com/mozilla-tw/FirefoxLite)
+# General
 
 Each github issue has at least 2 labels:
 
